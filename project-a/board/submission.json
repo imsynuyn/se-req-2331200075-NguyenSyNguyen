@@ -1,0 +1,29 @@
+{
+    "savedAt": "2026-08-27T13:15:12.265Z",
+    "groups": [
+        {
+            "id": "fc126eba-f9a2-483a-aba9-57cacced30e4",
+            "name": "Blockers",
+            "color": "#2563eb"
+        },
+        {
+            "id": "c6558a1a-21b1-438f-80e9-fae6fa794b62",
+            "name": "Standard Work",
+            "color": "#059669"
+        },
+        {
+            "id": "0a59d418-6230-44af-b7e6-ce8faed7b43e",
+            "name": "Minors",
+            "color": "#d97706"
+        }
+    ],
+    "tickets": [],
+    "analysis": {
+        "ambiguity1": "Yêu cầu \"advisor có thể override thủ công nếu student có special permission\" (Head of Advising) còn mơ hồ vì không định nghĩa \"special permission\" là gì: ai là người cấp phép (chính advisor tự quyết, hay cần phê duyệt từ khoa), có cần hồ sơ/giấy tờ chứng minh không, và override có giới hạn theo môn học hay số lần không. Nếu không làm rõ, hệ thống không thể xây dựng luồng xin phép/duyệt override một cách nhất quán.",
+        "ambiguity2": "",
+        "conflictSolution": "",
+        "nfr1": "",
+        "nfr2": "",
+        "nfr3": ""
+    }
+}
