@@ -1,5 +1,5 @@
 {
-    "savedAt": "2026-08-27T13:39:16.649Z",
+    "savedAt": "2026-08-27T13:39:51.419Z",
     "groups": [
         {
             "id": "0a59d418-6230-44af-b7e6-ce8faed7b43e",
@@ -27,6 +27,16 @@
             "id": "3243654d-f0a5-4ce2-be4d-52f6a10fa908",
             "title": "Student",
             "description": "As a Student, I want to scan a textbook's barcode with my phone camera, so that I can list it for sale without typing the ISBN and title manually.\nAC: (1) Scanner recognizes standard ISBN barcodes and auto-fills title/ISBN. (2) Student can edit auto-filled fields before publishing. (3) If unrecognized, the form falls back to manual entry.",
+            "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
+            "status": "todo",
+            "type": "User Story",
+            "priority": "Medium",
+            "owner": ""
+        },
+        {
+            "id": "f0c9c183-12dc-4ef6-9b8e-67a4da8f6a73",
+            "title": "Student",
+            "description": "As a Student, I want to list an item as an auction with a set end time, so that buyers can bid and I can get the best price.\nAC: (1) Seller sets a starting price and end date/time. (2) Bids below the current highest bid are rejected. (3) At end time, the highest bidder is notified and the listing is marked \"Sold pending exchange\".",
             "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
             "status": "todo",
             "type": "User Story",
