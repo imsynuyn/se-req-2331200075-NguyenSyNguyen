@@ -1,5 +1,5 @@
 {
-    "savedAt": "2026-08-27T13:15:12.265Z",
+    "savedAt": "2026-08-27T13:16:21.296Z",
     "groups": [
         {
             "id": "fc126eba-f9a2-483a-aba9-57cacced30e4",
@@ -20,7 +20,7 @@
     "tickets": [],
     "analysis": {
         "ambiguity1": "Yêu cầu \"advisor có thể override thủ công nếu student có special permission\" (Head of Advising) còn mơ hồ vì không định nghĩa \"special permission\" là gì: ai là người cấp phép (chính advisor tự quyết, hay cần phê duyệt từ khoa), có cần hồ sơ/giấy tờ chứng minh không, và override có giới hạn theo môn học hay số lần không. Nếu không làm rõ, hệ thống không thể xây dựng luồng xin phép/duyệt override một cách nhất quán.",
-        "ambiguity2": "",
+        "ambiguity2": "Yêu cầu \"cảnh báo nếu tôi chọn lớp bắt đầu lúc 8:00 AM\" (Freshmen focus group) mơ hồ vì mốc\n8:00 AM chỉ là sở thích cá nhân của một nhóm sinh viên, không phải quy tắc nghiệp vụ rõ ràng:\nngưỡng giờ \"quá sớm\" có nên cấu hình được theo từng sinh viên không, cảnh báo hiển thị dưới\ndạng gì (popup chặn thao tác hay chỉ là banner), và tính năng này áp dụng cho toàn bộ sinh viên\nhay chỉ optional theo cài đặt cá nhân.",
         "conflictSolution": "",
         "nfr1": "",
         "nfr2": "",
