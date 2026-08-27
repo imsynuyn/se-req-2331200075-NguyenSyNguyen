@@ -1,5 +1,5 @@
 {
-    "savedAt": "2026-08-27T13:44:50.355Z",
+    "savedAt": "2026-08-27T13:45:28.865Z",
     "groups": [
         {
             "id": "0a59d418-6230-44af-b7e6-ce8faed7b43e",
@@ -27,6 +27,16 @@
             "id": "76bf8212-fb4c-4dc4-b246-ec755783705a",
             "title": "Student",
             "description": "As a Student with a nut allergy, I want to filter the menu to hide all items containing peanuts, so that I don't have to see items that make me anxious.\nAC: (1) The \"No Peanuts\" filter removes matching items from every menu view. (2) The filter persists across the session. (3) Items with peanuts as a minor/hidden ingredient are also excluded.",
+            "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
+            "status": "todo",
+            "type": "User Story",
+            "priority": "Medium",
+            "owner": ""
+        },
+        {
+            "id": "55549bb1-e634-4a22-a274-36acd37d1239",
+            "title": "Student",
+            "description": "As a Student, I want to receive a push notification around 11:30 AM about a discount on the daily special, so that I'm reminded to order lunch and can use the deal.\nAC: (1) Notification is sent to opted-in students around 11:30 AM. (2) It includes the item name and discounted price. (3) Tapping it opens the app to that item.",
             "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
             "status": "todo",
             "type": "User Story",
