@@ -1,5 +1,5 @@
 {
-    "savedAt": "2026-08-27T13:45:50.725Z",
+    "savedAt": "2026-08-27T13:46:13.175Z",
     "groups": [
         {
             "id": "0a59d418-6230-44af-b7e6-ce8faed7b43e",
@@ -47,6 +47,16 @@
             "id": "2b13f072-94c7-41c7-963c-af91147cd0c1",
             "title": "Administrator/Staff",
             "description": "As a Chef, I want to mark a menu item as \"Sold Out\" instantly, so that students stop ordering food that is no longer available.\nAC: (1) Marking sold out removes the item from ordering on all active devices within seconds. (2) The item is still visible in the kitchen's own admin view, just non-orderable. (3) Any in-progress checkout for that item is blocked before payment completes.",
+            "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
+            "status": "todo",
+            "type": "User Story",
+            "priority": "Medium",
+            "owner": ""
+        },
+        {
+            "id": "a58bb321-f0d7-41bd-aff3-109040cb179d",
+            "title": "Administrator/Staff",
+            "description": "As a Cafeteria Manager, I want the kitchen display to show incoming orders as they arrive, so that kitchen staff can prepare food efficiently and reduce line wait times.\nAC: (1) New orders appear within seconds, sorted by arrival time. (2) The display keeps working offline for at least 10 minutes without crashing. (3) Once reconnected, queued orders sync automatically without duplicates.",
             "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
             "status": "todo",
             "type": "User Story",
