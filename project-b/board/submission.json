@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-27T13:40:24.449Z",
+  "savedAt": "2026-08-27T13:40:53.779Z",
   "groups": [
     {
       "id": "0a59d418-6230-44af-b7e6-ce8faed7b43e",
@@ -47,6 +47,16 @@
       "id": "07f9fc42-ec7f-451b-ac79-4d5400a25a5d",
       "title": "Student",
       "description": "As a Student, I want to be required to pick a Safe Exchange Zone before I can chat with a buyer/seller, so that in-person meetups happen in secure, monitored locations.\nAC: (1) Chat is locked until a zone is selected. (2) Zone list is limited to Campus-Police-approved locations. (3) The selected zone is shown to both parties in the chat header.",
+      "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "63aa8dd5-469d-40fc-bd44-a709eba0debb",
+      "title": "Administrator/Staff",
+      "description": "As a Campus Police administrator, I want to manage the list of approved Safe Exchange Zones, so that the app always reflects currently monitored, secure locations.\nAC: (1) Admin can add/edit/deactivate zone entries. (2) Deactivated zones no longer appear as selectable options. (3) Changes take effect immediately without redeploy.",
       "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
       "status": "todo",
       "type": "User Story",
