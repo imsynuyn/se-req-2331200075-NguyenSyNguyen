@@ -1,5 +1,5 @@
 {
-    "savedAt": "2026-08-27T13:31:55.994Z",
+    "savedAt": "2026-08-27T13:33:28.634Z",
     "groups": [
         {
             "id": "0a59d418-6230-44af-b7e6-ce8faed7b43e",
@@ -60,6 +60,36 @@
             "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
             "status": "todo",
             "type": "User Story",
+            "priority": "Medium",
+            "owner": ""
+        },
+        {
+            "id": "0ed13e83-4af1-4f15-8915-0b54d601f7c8",
+            "title": "NFR Epic 1: NFR 1: Security & Privacy — Hệ thống phải đảm bảo một sinh viên không ",
+            "description": "NFR 1: Security & Privacy — Hệ thống phải đảm bảo một sinh viên không bao giờ xem được thời\nkhóa biểu của sinh viên khác (role-based access control), và mọi lần advisor override prerequisite\nphải được ghi log (timestamp, advisor ID, student ID, lý do) phục vụ audit.",
+            "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
+            "status": "todo",
+            "type": "Epic",
+            "priority": "Medium",
+            "owner": ""
+        },
+        {
+            "id": "53ef5133-1927-4b64-a30b-51b9fcbdf694",
+            "title": "NFR Epic 2: NFR 2: Reliability / Data Integrity — Dữ liệu sĩ số lớp học phải đồng ",
+            "description": "NFR 2: Reliability / Data Integrity — Dữ liệu sĩ số lớp học phải đồng bộ real-time với database\ncủa trường; hệ thống không được cho phép thêm vào roadmap một lớp đã đầy chỗ (đối với học kỳ\nsắp đăng ký).",
+            "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
+            "status": "todo",
+            "type": "Epic",
+            "priority": "Medium",
+            "owner": ""
+        },
+        {
+            "id": "8e69f8f2-8944-4122-acc2-bc3f53828fd5",
+            "title": "NFR Epic 3: NFR 3: Usability — Giao diện kéo-thả (drag-and-drop) lịch học phải phả",
+            "description": "NFR 3: Usability — Giao diện kéo-thả (drag-and-drop) lịch học phải phản hồi mượt (dưới ~200ms),\ncảnh báo (ví dụ lớp 8AM) phải hiển thị rõ ràng, dễ nhận biết ngay khi thao tác.",
+            "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
+            "status": "todo",
+            "type": "Epic",
             "priority": "Medium",
             "owner": ""
         }
