@@ -1,5 +1,5 @@
 {
-    "savedAt": "2026-08-27T13:44:20.075Z",
+    "savedAt": "2026-08-27T13:44:50.355Z",
     "groups": [
         {
             "id": "0a59d418-6230-44af-b7e6-ce8faed7b43e",
@@ -17,6 +17,16 @@
             "id": "461b37fc-b7a6-4f30-ba9b-9b025dd9a0eb",
             "title": "Student",
             "description": "As a Student, I want to place a food order from my phone while walking between classes, so that I don't have to wait in the cafeteria line.\nAC: (1) Order can be placed and paid for before arriving. (2) Confirmation includes an estimated pickup time. (3) Order appears on the kitchen display in real time upon submission.",
+            "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
+            "status": "todo",
+            "type": "User Story",
+            "priority": "Medium",
+            "owner": ""
+        },
+        {
+            "id": "76bf8212-fb4c-4dc4-b246-ec755783705a",
+            "title": "Student",
+            "description": "As a Student with a nut allergy, I want to filter the menu to hide all items containing peanuts, so that I don't have to see items that make me anxious.\nAC: (1) The \"No Peanuts\" filter removes matching items from every menu view. (2) The filter persists across the session. (3) Items with peanuts as a minor/hidden ingredient are also excluded.",
             "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
             "status": "todo",
             "type": "User Story",
