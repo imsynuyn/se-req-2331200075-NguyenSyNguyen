@@ -1,5 +1,5 @@
 {
-    "savedAt": "2026-08-27T13:31:17.037Z",
+    "savedAt": "2026-08-27T13:31:55.994Z",
     "groups": [
         {
             "id": "0a59d418-6230-44af-b7e6-ce8faed7b43e",
@@ -47,6 +47,16 @@
             "id": "bd7de330-d5ea-4517-a341-cb55717f2320",
             "title": "Administrator/Staff",
             "description": "As an Advising Staff member, I want to manually override a prerequisite restriction for a student with special permission, so that exceptions can be granted without breaking system integrity.\nAC: (1) Only Advisor/Staff role can trigger the override action. (2) Override requires a written justification note. (3) Once submitted, the override applies immediately to that student's account.",
+            "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
+            "status": "todo",
+            "type": "User Story",
+            "priority": "Medium",
+            "owner": ""
+        },
+        {
+            "id": "3ebc4006-da76-4f05-9194-b044b04497f3",
+            "title": "Administrator/Staff",
+            "description": "As an Advising Staff member, I want every manual override logged with timestamp, advisor ID, student ID, and reason, so that we maintain an audit trail for compliance.\nAC: (1) Each override creates an immutable log entry. (2) Log entries are viewable only in an admin-only audit report. (3) Students cannot edit or delete log entries.",
             "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
             "status": "todo",
             "type": "User Story",
