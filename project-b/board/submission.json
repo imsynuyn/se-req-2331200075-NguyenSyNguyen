@@ -1,5 +1,5 @@
 {
-    "savedAt": "2026-08-27T13:37:35.623Z",
+    "savedAt": "2026-08-27T13:38:38.500Z",
     "groups": [
         {
             "id": "0a59d418-6230-44af-b7e6-ce8faed7b43e",
@@ -12,7 +12,18 @@
             "color": "#2563eb"
         }
     ],
-    "tickets": [],
+    "tickets": [
+        {
+            "id": "cddfe016-cdb3-4900-a3fe-02a61c1fe423",
+            "title": "Student",
+            "description": "As a Student, I want to register using only my university .edu email, so that the marketplace stays exclusive to verified students.\nAC: (1) Non-.edu domains are rejected with a clear error. (2) A verification link is sent to the .edu address before activation. (3) Unverified accounts cannot list or buy items.",
+            "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
+            "status": "todo",
+            "type": "User Story",
+            "priority": "Medium",
+            "owner": ""
+        }
+    ],
     "analysis": {
         "ambiguity1": "Yêu cầu \"cho phép đấu giá (auction) chứ không chỉ giá cố định\" (Senior student) còn mơ hồ vì\nkhông định nghĩa thời lượng đấu giá, bước giá tối thiểu (bid increment), có thông báo cho người\nbị outbid không, và điều gì xảy ra nếu hết thời gian mà không ai đặt giá (huỷ hay tự bán ở giá\nkhởi điểm).",
         "ambiguity2": "Yêu cầu \"quét mã vạch bằng camera điện thoại\" (Senior student) mơ hồ vì chưa rõ hệ thống sẽ\nlàm gì sau khi quét (tự động điền tiêu đề/mô tả từ nguồn dữ liệu ISBN nào), và không rõ tính\nnăng này áp dụng cho loại vật phẩm nào — vì context của app còn bao gồm cả tủ lạnh mini, bàn\nghế... vốn không có mã ISBN để quét.",
