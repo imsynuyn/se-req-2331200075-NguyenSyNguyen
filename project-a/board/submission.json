@@ -1,5 +1,5 @@
 {
-    "savedAt": "2026-08-27T13:27:49.798Z",
+    "savedAt": "2026-08-27T13:29:29.917Z",
     "groups": [
         {
             "id": "0a59d418-6230-44af-b7e6-ce8faed7b43e",
@@ -17,6 +17,16 @@
             "id": "1352178a-3dac-4328-964d-78dbfcae845b",
             "title": "Student",
             "description": "As a Student, I want to see a warning when I select a class starting at 8:00 AM, so that I can avoid scheduling classes I'm likely to oversleep for.\nAC: (1) Given a class starts before 9:00 AM, when added to the calendar, a visible warning banner appears. (2) Warning shows the exact start time. (3) Student can dismiss the warning and still add the class.",
+            "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
+            "status": "todo",
+            "type": "User Story",
+            "priority": "Medium",
+            "owner": ""
+        },
+        {
+            "id": "8a73b0fe-01c4-4e43-aeb4-d5576ffb2e70",
+            "title": "Student",
+            "description": "As a Student, I want to drag and drop courses onto a calendar view, so that I can visually check if my schedule fits before committing.\nAC: (1) Course card can be dragged from the catalog and dropped onto a weekly grid. (2) Dropping on an invalid/occupied slot snaps back with an error. (3) Calendar updates instantly to reflect placed courses.",
             "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
             "status": "todo",
             "type": "User Story",
