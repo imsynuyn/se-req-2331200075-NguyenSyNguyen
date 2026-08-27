@@ -1,5 +1,5 @@
 {
-    "savedAt": "2026-08-27T13:46:13.175Z",
+    "savedAt": "2026-08-27T13:46:30.245Z",
     "groups": [
         {
             "id": "0a59d418-6230-44af-b7e6-ce8faed7b43e",
@@ -60,6 +60,36 @@
             "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
             "status": "todo",
             "type": "User Story",
+            "priority": "Medium",
+            "owner": ""
+        },
+        {
+            "id": "38a722ab-2472-43f0-ab18-8303c8db034c",
+            "title": "NFR Epic 1: NFR 1: Reliability (Offline resilience) — Kitchen display phải hoạt độ",
+            "description": "NFR 1: Reliability (Offline resilience) — Kitchen display phải hoạt động ổn định, không crash,\nkhi mất mạng tối thiểu 10 phút, và tự đồng bộ lại khi có kết nối.",
+            "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
+            "status": "todo",
+            "type": "Epic",
+            "priority": "Medium",
+            "owner": ""
+        },
+        {
+            "id": "a99b0f8a-212d-4285-8b67-5aecf754018a",
+            "title": "NFR Epic 2: NFR 2: Real-time Performance — Trạng thái \"Sold Out\" và đơn hàng mới p",
+            "description": "NFR 2: Real-time Performance — Trạng thái \"Sold Out\" và đơn hàng mới phải cập nhật tới mọi\nthiết bị đang hoạt động trong vòng vài giây để tránh đặt nhầm món đã hết.",
+            "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
+            "status": "todo",
+            "type": "Epic",
+            "priority": "Medium",
+            "owner": ""
+        },
+        {
+            "id": "a2ff7746-c40e-49a5-80a7-e5ae06757465",
+            "title": "NFR Epic 3: NFR 3: Accessibility / Usability — Bộ lọc dị ứng (ví dụ \"No Peanuts\") ",
+            "description": "NFR 3: Accessibility / Usability — Bộ lọc dị ứng (ví dụ \"No Peanuts\") phải ẩn hoàn toàn món ăn\nliên quan khỏi mọi màn hình menu, không chỉ đơn thuần gắn nhãn cảnh báo.",
+            "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
+            "status": "todo",
+            "type": "Epic",
             "priority": "Medium",
             "owner": ""
         }
