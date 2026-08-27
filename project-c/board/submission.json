@@ -1,5 +1,5 @@
 {
-    "savedAt": "2026-08-27T13:42:19.350Z",
+    "savedAt": "2026-08-27T13:42:51.506Z",
     "groups": [
         {
             "id": "0a59d418-6230-44af-b7e6-ce8faed7b43e",
@@ -15,7 +15,7 @@
     "tickets": [],
     "analysis": {
         "ambiguity1": "Yêu cầu \"Chef có thể đánh dấu món 'Sold Out' ngay lập tức\" còn mơ hồ vì chưa rõ ai có quyền\nthao tác này (chỉ Chef hay cả nhân viên bếp khác), và \"ngay lập tức\" có nghĩa là gì đối với các\nđơn hàng đang trong quá trình đặt (checkout) — có bị huỷ/chặn thanh toán hay không.",
-        "ambiguity2": "",
+        "ambiguity2": "Yêu cầu \"kitchen display hoạt động offline ít nhất 10 phút và đồng bộ khi có mạng lại\" mơ hồ vì\nkhông nêu rõ điều gì xảy ra với đơn hàng sinh viên đặt trong lúc offline (có được xếp hàng chờ\ngửi không, hay bị từ chối), và cách xử lý xung đột nếu một món đã bán hết trong lúc app đang\noffline nhưng đơn hàng cho món đó vẫn được đồng bộ lên sau.",
         "conflictSolution": "",
         "nfr1": "",
         "nfr2": "",
