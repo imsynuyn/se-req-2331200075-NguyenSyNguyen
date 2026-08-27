@@ -1,5 +1,5 @@
 {
-    "savedAt": "2026-08-27T13:45:28.865Z",
+    "savedAt": "2026-08-27T13:45:50.725Z",
     "groups": [
         {
             "id": "0a59d418-6230-44af-b7e6-ce8faed7b43e",
@@ -37,6 +37,16 @@
             "id": "55549bb1-e634-4a22-a274-36acd37d1239",
             "title": "Student",
             "description": "As a Student, I want to receive a push notification around 11:30 AM about a discount on the daily special, so that I'm reminded to order lunch and can use the deal.\nAC: (1) Notification is sent to opted-in students around 11:30 AM. (2) It includes the item name and discounted price. (3) Tapping it opens the app to that item.",
+            "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
+            "status": "todo",
+            "type": "User Story",
+            "priority": "Medium",
+            "owner": ""
+        },
+        {
+            "id": "2b13f072-94c7-41c7-963c-af91147cd0c1",
+            "title": "Administrator/Staff",
+            "description": "As a Chef, I want to mark a menu item as \"Sold Out\" instantly, so that students stop ordering food that is no longer available.\nAC: (1) Marking sold out removes the item from ordering on all active devices within seconds. (2) The item is still visible in the kitchen's own admin view, just non-orderable. (3) Any in-progress checkout for that item is blocked before payment completes.",
             "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
             "status": "todo",
             "type": "User Story",
