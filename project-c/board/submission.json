@@ -1,0 +1,24 @@
+{
+    "savedAt": "2026-08-27T13:42:19.350Z",
+    "groups": [
+        {
+            "id": "0a59d418-6230-44af-b7e6-ce8faed7b43e",
+            "name": "Minors",
+            "color": "#d97706"
+        },
+        {
+            "id": "21b8213b-d884-468a-9b25-cc0734531353",
+            "name": "Standard Work",
+            "color": "#2563eb"
+        }
+    ],
+    "tickets": [],
+    "analysis": {
+        "ambiguity1": "Yêu cầu \"Chef có thể đánh dấu món 'Sold Out' ngay lập tức\" còn mơ hồ vì chưa rõ ai có quyền\nthao tác này (chỉ Chef hay cả nhân viên bếp khác), và \"ngay lập tức\" có nghĩa là gì đối với các\nđơn hàng đang trong quá trình đặt (checkout) — có bị huỷ/chặn thanh toán hay không.",
+        "ambiguity2": "",
+        "conflictSolution": "",
+        "nfr1": "",
+        "nfr2": "",
+        "nfr3": ""
+    }
+}
