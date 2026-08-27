@@ -1,5 +1,5 @@
 {
-    "savedAt": "2026-08-27T13:30:15.508Z",
+    "savedAt": "2026-08-27T13:31:17.037Z",
     "groups": [
         {
             "id": "0a59d418-6230-44af-b7e6-ce8faed7b43e",
@@ -37,6 +37,16 @@
             "id": "3c4247c4-c29b-45f8-90c5-d5603e02d13c",
             "title": "Student",
             "description": "As a Student, I want the system to block me from selecting Course B before completing Course A, so that I don't build an invalid schedule.\nAC: (1) System checks the prerequisite chain before allowing selection. (2) If unmet, selection is blocked with a message naming the missing prerequisite. (3) Selection succeeds if the prerequisite is met or an active override exists.",
+            "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
+            "status": "todo",
+            "type": "User Story",
+            "priority": "Medium",
+            "owner": ""
+        },
+        {
+            "id": "bd7de330-d5ea-4517-a341-cb55717f2320",
+            "title": "Administrator/Staff",
+            "description": "As an Advising Staff member, I want to manually override a prerequisite restriction for a student with special permission, so that exceptions can be granted without breaking system integrity.\nAC: (1) Only Advisor/Staff role can trigger the override action. (2) Override requires a written justification note. (3) Once submitted, the override applies immediately to that student's account.",
             "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
             "status": "todo",
             "type": "User Story",
