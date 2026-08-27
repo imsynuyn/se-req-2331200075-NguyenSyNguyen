@@ -1,75 +1,105 @@
 {
-  "savedAt": "2026-08-27T13:40:53.779Z",
-  "groups": [
-    {
-      "id": "0a59d418-6230-44af-b7e6-ce8faed7b43e",
-      "name": "Minors",
-      "color": "#d97706"
-    },
-    {
-      "id": "21b8213b-d884-468a-9b25-cc0734531353",
-      "name": "Standard Work",
-      "color": "#2563eb"
+    "savedAt": "2026-08-27T13:41:13.769Z",
+    "groups": [
+        {
+            "id": "0a59d418-6230-44af-b7e6-ce8faed7b43e",
+            "name": "Minors",
+            "color": "#d97706"
+        },
+        {
+            "id": "21b8213b-d884-468a-9b25-cc0734531353",
+            "name": "Standard Work",
+            "color": "#2563eb"
+        }
+    ],
+    "tickets": [
+        {
+            "id": "cddfe016-cdb3-4900-a3fe-02a61c1fe423",
+            "title": "Student",
+            "description": "As a Student, I want to register using only my university .edu email, so that the marketplace stays exclusive to verified students.\nAC: (1) Non-.edu domains are rejected with a clear error. (2) A verification link is sent to the .edu address before activation. (3) Unverified accounts cannot list or buy items.",
+            "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
+            "status": "todo",
+            "type": "User Story",
+            "priority": "Medium",
+            "owner": ""
+        },
+        {
+            "id": "3243654d-f0a5-4ce2-be4d-52f6a10fa908",
+            "title": "Student",
+            "description": "As a Student, I want to scan a textbook's barcode with my phone camera, so that I can list it for sale without typing the ISBN and title manually.\nAC: (1) Scanner recognizes standard ISBN barcodes and auto-fills title/ISBN. (2) Student can edit auto-filled fields before publishing. (3) If unrecognized, the form falls back to manual entry.",
+            "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
+            "status": "todo",
+            "type": "User Story",
+            "priority": "Medium",
+            "owner": ""
+        },
+        {
+            "id": "f0c9c183-12dc-4ef6-9b8e-67a4da8f6a73",
+            "title": "Student",
+            "description": "As a Student, I want to list an item as an auction with a set end time, so that buyers can bid and I can get the best price.\nAC: (1) Seller sets a starting price and end date/time. (2) Bids below the current highest bid are rejected. (3) At end time, the highest bidder is notified and the listing is marked \"Sold pending exchange\".",
+            "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
+            "status": "todo",
+            "type": "User Story",
+            "priority": "Medium",
+            "owner": ""
+        },
+        {
+            "id": "07f9fc42-ec7f-451b-ac79-4d5400a25a5d",
+            "title": "Student",
+            "description": "As a Student, I want to be required to pick a Safe Exchange Zone before I can chat with a buyer/seller, so that in-person meetups happen in secure, monitored locations.\nAC: (1) Chat is locked until a zone is selected. (2) Zone list is limited to Campus-Police-approved locations. (3) The selected zone is shown to both parties in the chat header.",
+            "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
+            "status": "todo",
+            "type": "User Story",
+            "priority": "Medium",
+            "owner": ""
+        },
+        {
+            "id": "63aa8dd5-469d-40fc-bd44-a709eba0debb",
+            "title": "Administrator/Staff",
+            "description": "As a Campus Police administrator, I want to manage the list of approved Safe Exchange Zones, so that the app always reflects currently monitored, secure locations.\nAC: (1) Admin can add/edit/deactivate zone entries. (2) Deactivated zones no longer appear as selectable options. (3) Changes take effect immediately without redeploy.",
+            "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
+            "status": "todo",
+            "type": "User Story",
+            "priority": "Medium",
+            "owner": ""
+        },
+        {
+            "id": "5151509e-defe-482f-a648-5f23defb3945",
+            "title": "NFR Epic 1: NFR 1: Security — Chỉ tài khoản đăng ký bằng email .edu hợp lệ mới đượ",
+            "description": "NFR 1: Security — Chỉ tài khoản đăng ký bằng email .edu hợp lệ mới được tạo tài khoản; cần xác\nminh email trước khi kích hoạt.",
+            "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
+            "status": "todo",
+            "type": "Epic",
+            "priority": "Medium",
+            "owner": ""
+        },
+        {
+            "id": "efc98aab-bb31-4f3b-b2f4-475d27e52314",
+            "title": "NFR Epic 2: NFR 2: Safety / Compliance — Người dùng bắt buộc phải chọn một \"Safe E",
+            "description": "NFR 2: Safety / Compliance — Người dùng bắt buộc phải chọn một \"Safe Exchange Zone\" (được\nCampus Police phê duyệt) trước khi tính năng chat được mở khoá cho mỗi giao dịch.",
+            "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
+            "status": "todo",
+            "type": "Epic",
+            "priority": "Medium",
+            "owner": ""
+        },
+        {
+            "id": "915c44fa-f69f-4f02-acc2-98f50ac6ab35",
+            "title": "NFR Epic 3: NFR 3: Performance — Tính năng quét mã vạch bằng camera phải trả kết q",
+            "description": "NFR 3: Performance — Tính năng quét mã vạch bằng camera phải trả kết quả nhanh (dưới ~2 giây)\nđể không làm gián đoạn trải nghiệm đăng bán.",
+            "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
+            "status": "todo",
+            "type": "Epic",
+            "priority": "Medium",
+            "owner": ""
+        }
+    ],
+    "analysis": {
+        "ambiguity1": "Yêu cầu \"cho phép đấu giá (auction) chứ không chỉ giá cố định\" (Senior student) còn mơ hồ vì\nkhông định nghĩa thời lượng đấu giá, bước giá tối thiểu (bid increment), có thông báo cho người\nbị outbid không, và điều gì xảy ra nếu hết thời gian mà không ai đặt giá (huỷ hay tự bán ở giá\nkhởi điểm).",
+        "ambiguity2": "Yêu cầu \"quét mã vạch bằng camera điện thoại\" (Senior student) mơ hồ vì chưa rõ hệ thống sẽ\nlàm gì sau khi quét (tự động điền tiêu đề/mô tả từ nguồn dữ liệu ISBN nào), và không rõ tính\nnăng này áp dụng cho loại vật phẩm nào — vì context của app còn bao gồm cả tủ lạnh mini, bàn\nghế... vốn không có mã ISBN để quét.",
+        "conflictSolution": "Xung đột: University Legal Team khẳng định app không được xử lý tiền (không phải ngân hàng,\nsinh viên tự trả nhau qua Venmo/tiền mặt), nhưng Student Union President lại muốn thu phí giao\ndịch 2% để gây quỹ hoạt động câu lạc bộ — điều này đòi hỏi app phải \"chạm\" vào dòng tiền.\n\nGiải pháp đề xuất: Tích hợp một cổng thanh toán bên thứ ba đã được cấp phép (ví dụ Stripe\nConnect) để xử lý và giữ tiền hợp pháp thay cho trường; cổng này có thể tự động trích 2% phí\nnền tảng trước khi chuyển phần còn lại cho người bán. Như vậy trường/app không trực tiếp \"giữ\ntiền\" (vẫn tuân thủ yêu cầu Legal), trong khi Student Union vẫn đạt được mục tiêu thu phí. Nếu\nphương án này không khả thi về pháp lý/chi phí, phương án dự phòng là nút \"tip tự nguyện cho\nStudent Union\" thay vì phí bắt buộc.",
+        "nfr1": "NFR 1: Security — Chỉ tài khoản đăng ký bằng email .edu hợp lệ mới được tạo tài khoản; cần xác\nminh email trước khi kích hoạt.",
+        "nfr2": "NFR 2: Safety / Compliance — Người dùng bắt buộc phải chọn một \"Safe Exchange Zone\" (được\nCampus Police phê duyệt) trước khi tính năng chat được mở khoá cho mỗi giao dịch.",
+        "nfr3": "NFR 3: Performance — Tính năng quét mã vạch bằng camera phải trả kết quả nhanh (dưới ~2 giây)\nđể không làm gián đoạn trải nghiệm đăng bán."
     }
-  ],
-  "tickets": [
-    {
-      "id": "cddfe016-cdb3-4900-a3fe-02a61c1fe423",
-      "title": "Student",
-      "description": "As a Student, I want to register using only my university .edu email, so that the marketplace stays exclusive to verified students.\nAC: (1) Non-.edu domains are rejected with a clear error. (2) A verification link is sent to the .edu address before activation. (3) Unverified accounts cannot list or buy items.",
-      "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
-      "status": "todo",
-      "type": "User Story",
-      "priority": "Medium",
-      "owner": ""
-    },
-    {
-      "id": "3243654d-f0a5-4ce2-be4d-52f6a10fa908",
-      "title": "Student",
-      "description": "As a Student, I want to scan a textbook's barcode with my phone camera, so that I can list it for sale without typing the ISBN and title manually.\nAC: (1) Scanner recognizes standard ISBN barcodes and auto-fills title/ISBN. (2) Student can edit auto-filled fields before publishing. (3) If unrecognized, the form falls back to manual entry.",
-      "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
-      "status": "todo",
-      "type": "User Story",
-      "priority": "Medium",
-      "owner": ""
-    },
-    {
-      "id": "f0c9c183-12dc-4ef6-9b8e-67a4da8f6a73",
-      "title": "Student",
-      "description": "As a Student, I want to list an item as an auction with a set end time, so that buyers can bid and I can get the best price.\nAC: (1) Seller sets a starting price and end date/time. (2) Bids below the current highest bid are rejected. (3) At end time, the highest bidder is notified and the listing is marked \"Sold pending exchange\".",
-      "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
-      "status": "todo",
-      "type": "User Story",
-      "priority": "Medium",
-      "owner": ""
-    },
-    {
-      "id": "07f9fc42-ec7f-451b-ac79-4d5400a25a5d",
-      "title": "Student",
-      "description": "As a Student, I want to be required to pick a Safe Exchange Zone before I can chat with a buyer/seller, so that in-person meetups happen in secure, monitored locations.\nAC: (1) Chat is locked until a zone is selected. (2) Zone list is limited to Campus-Police-approved locations. (3) The selected zone is shown to both parties in the chat header.",
-      "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
-      "status": "todo",
-      "type": "User Story",
-      "priority": "Medium",
-      "owner": ""
-    },
-    {
-      "id": "63aa8dd5-469d-40fc-bd44-a709eba0debb",
-      "title": "Administrator/Staff",
-      "description": "As a Campus Police administrator, I want to manage the list of approved Safe Exchange Zones, so that the app always reflects currently monitored, secure locations.\nAC: (1) Admin can add/edit/deactivate zone entries. (2) Deactivated zones no longer appear as selectable options. (3) Changes take effect immediately without redeploy.",
-      "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
-      "status": "todo",
-      "type": "User Story",
-      "priority": "Medium",
-      "owner": ""
-    }
-  ],
-  "analysis": {
-    "ambiguity1": "Yêu cầu \"cho phép đấu giá (auction) chứ không chỉ giá cố định\" (Senior student) còn mơ hồ vì\nkhông định nghĩa thời lượng đấu giá, bước giá tối thiểu (bid increment), có thông báo cho người\nbị outbid không, và điều gì xảy ra nếu hết thời gian mà không ai đặt giá (huỷ hay tự bán ở giá\nkhởi điểm).",
-    "ambiguity2": "Yêu cầu \"quét mã vạch bằng camera điện thoại\" (Senior student) mơ hồ vì chưa rõ hệ thống sẽ\nlàm gì sau khi quét (tự động điền tiêu đề/mô tả từ nguồn dữ liệu ISBN nào), và không rõ tính\nnăng này áp dụng cho loại vật phẩm nào — vì context của app còn bao gồm cả tủ lạnh mini, bàn\nghế... vốn không có mã ISBN để quét.",
-    "conflictSolution": "Xung đột: University Legal Team khẳng định app không được xử lý tiền (không phải ngân hàng,\nsinh viên tự trả nhau qua Venmo/tiền mặt), nhưng Student Union President lại muốn thu phí giao\ndịch 2% để gây quỹ hoạt động câu lạc bộ — điều này đòi hỏi app phải \"chạm\" vào dòng tiền.\n\nGiải pháp đề xuất: Tích hợp một cổng thanh toán bên thứ ba đã được cấp phép (ví dụ Stripe\nConnect) để xử lý và giữ tiền hợp pháp thay cho trường; cổng này có thể tự động trích 2% phí\nnền tảng trước khi chuyển phần còn lại cho người bán. Như vậy trường/app không trực tiếp \"giữ\ntiền\" (vẫn tuân thủ yêu cầu Legal), trong khi Student Union vẫn đạt được mục tiêu thu phí. Nếu\nphương án này không khả thi về pháp lý/chi phí, phương án dự phòng là nút \"tip tự nguyện cho\nStudent Union\" thay vì phí bắt buộc.",
-    "nfr1": "NFR 1: Security — Chỉ tài khoản đăng ký bằng email .edu hợp lệ mới được tạo tài khoản; cần xác\nminh email trước khi kích hoạt.",
-    "nfr2": "NFR 2: Safety / Compliance — Người dùng bắt buộc phải chọn một \"Safe Exchange Zone\" (được\nCampus Police phê duyệt) trước khi tính năng chat được mở khoá cho mỗi giao dịch.",
-    "nfr3": "NFR 3: Performance — Tính năng quét mã vạch bằng camera phải trả kết quả nhanh (dưới ~2 giây)\nđể không làm gián đoạn trải nghiệm đăng bán."
-  }
 }
