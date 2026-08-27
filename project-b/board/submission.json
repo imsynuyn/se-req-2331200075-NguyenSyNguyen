@@ -1,24 +1,24 @@
 {
-  "savedAt": "2026-08-27T13:36:13.773Z",
-  "groups": [
-    {
-      "id": "0a59d418-6230-44af-b7e6-ce8faed7b43e",
-      "name": "Minors",
-      "color": "#d97706"
-    },
-    {
-      "id": "21b8213b-d884-468a-9b25-cc0734531353",
-      "name": "Standard Work",
-      "color": "#2563eb"
+    "savedAt": "2026-08-27T13:36:38.383Z",
+    "groups": [
+        {
+            "id": "0a59d418-6230-44af-b7e6-ce8faed7b43e",
+            "name": "Minors",
+            "color": "#d97706"
+        },
+        {
+            "id": "21b8213b-d884-468a-9b25-cc0734531353",
+            "name": "Standard Work",
+            "color": "#2563eb"
+        }
+    ],
+    "tickets": [],
+    "analysis": {
+        "ambiguity1": "Yêu cầu \"cho phép đấu giá (auction) chứ không chỉ giá cố định\" (Senior student) còn mơ hồ vì\nkhông định nghĩa thời lượng đấu giá, bước giá tối thiểu (bid increment), có thông báo cho người\nbị outbid không, và điều gì xảy ra nếu hết thời gian mà không ai đặt giá (huỷ hay tự bán ở giá\nkhởi điểm).",
+        "ambiguity2": "Yêu cầu \"quét mã vạch bằng camera điện thoại\" (Senior student) mơ hồ vì chưa rõ hệ thống sẽ\nlàm gì sau khi quét (tự động điền tiêu đề/mô tả từ nguồn dữ liệu ISBN nào), và không rõ tính\nnăng này áp dụng cho loại vật phẩm nào — vì context của app còn bao gồm cả tủ lạnh mini, bàn\nghế... vốn không có mã ISBN để quét.",
+        "conflictSolution": "Xung đột: University Legal Team khẳng định app không được xử lý tiền (không phải ngân hàng,\nsinh viên tự trả nhau qua Venmo/tiền mặt), nhưng Student Union President lại muốn thu phí giao\ndịch 2% để gây quỹ hoạt động câu lạc bộ — điều này đòi hỏi app phải \"chạm\" vào dòng tiền.\n\nGiải pháp đề xuất: Tích hợp một cổng thanh toán bên thứ ba đã được cấp phép (ví dụ Stripe\nConnect) để xử lý và giữ tiền hợp pháp thay cho trường; cổng này có thể tự động trích 2% phí\nnền tảng trước khi chuyển phần còn lại cho người bán. Như vậy trường/app không trực tiếp \"giữ\ntiền\" (vẫn tuân thủ yêu cầu Legal), trong khi Student Union vẫn đạt được mục tiêu thu phí. Nếu\nphương án này không khả thi về pháp lý/chi phí, phương án dự phòng là nút \"tip tự nguyện cho\nStudent Union\" thay vì phí bắt buộc.",
+        "nfr1": "",
+        "nfr2": "",
+        "nfr3": ""
     }
-  ],
-  "tickets": [],
-  "analysis": {
-    "ambiguity1": "Yêu cầu \"cho phép đấu giá (auction) chứ không chỉ giá cố định\" (Senior student) còn mơ hồ vì\nkhông định nghĩa thời lượng đấu giá, bước giá tối thiểu (bid increment), có thông báo cho người\nbị outbid không, và điều gì xảy ra nếu hết thời gian mà không ai đặt giá (huỷ hay tự bán ở giá\nkhởi điểm).",
-    "ambiguity2": "Yêu cầu \"quét mã vạch bằng camera điện thoại\" (Senior student) mơ hồ vì chưa rõ hệ thống sẽ\nlàm gì sau khi quét (tự động điền tiêu đề/mô tả từ nguồn dữ liệu ISBN nào), và không rõ tính\nnăng này áp dụng cho loại vật phẩm nào — vì context của app còn bao gồm cả tủ lạnh mini, bàn\nghế... vốn không có mã ISBN để quét.",
-    "conflictSolution": "",
-    "nfr1": "",
-    "nfr2": "",
-    "nfr3": ""
-  }
 }
