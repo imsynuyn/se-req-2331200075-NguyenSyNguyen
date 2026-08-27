@@ -1,5 +1,5 @@
 {
-    "savedAt": "2026-08-27T13:29:29.917Z",
+    "savedAt": "2026-08-27T13:30:15.508Z",
     "groups": [
         {
             "id": "0a59d418-6230-44af-b7e6-ce8faed7b43e",
@@ -27,6 +27,16 @@
             "id": "8a73b0fe-01c4-4e43-aeb4-d5576ffb2e70",
             "title": "Student",
             "description": "As a Student, I want to drag and drop courses onto a calendar view, so that I can visually check if my schedule fits before committing.\nAC: (1) Course card can be dragged from the catalog and dropped onto a weekly grid. (2) Dropping on an invalid/occupied slot snaps back with an error. (3) Calendar updates instantly to reflect placed courses.",
+            "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
+            "status": "todo",
+            "type": "User Story",
+            "priority": "Medium",
+            "owner": ""
+        },
+        {
+            "id": "3c4247c4-c29b-45f8-90c5-d5603e02d13c",
+            "title": "Student",
+            "description": "As a Student, I want the system to block me from selecting Course B before completing Course A, so that I don't build an invalid schedule.\nAC: (1) System checks the prerequisite chain before allowing selection. (2) If unmet, selection is blocked with a message naming the missing prerequisite. (3) Selection succeeds if the prerequisite is met or an active override exists.",
             "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
             "status": "todo",
             "type": "User Story",
