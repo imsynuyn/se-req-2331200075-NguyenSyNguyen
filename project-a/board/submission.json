@@ -1,25 +1,31 @@
 {
-    "savedAt": "2026-08-27T13:19:01.765Z",
+    "savedAt": "2026-08-27T13:27:49.798Z",
     "groups": [
-        {
-            "id": "fc126eba-f9a2-483a-aba9-57cacced30e4",
-            "name": "Blockers",
-            "color": "#2563eb"
-        },
-        {
-            "id": "c6558a1a-21b1-438f-80e9-fae6fa794b62",
-            "name": "Standard Work",
-            "color": "#059669"
-        },
         {
             "id": "0a59d418-6230-44af-b7e6-ce8faed7b43e",
             "name": "Minors",
             "color": "#d97706"
+        },
+        {
+            "id": "21b8213b-d884-468a-9b25-cc0734531353",
+            "name": "Standard Work",
+            "color": "#2563eb"
         }
     ],
-    "tickets": [],
+    "tickets": [
+        {
+            "id": "1352178a-3dac-4328-964d-78dbfcae845b",
+            "title": "Student",
+            "description": "As a Student, I want to see a warning when I select a class starting at 8:00 AM, so that I can avoid scheduling classes I'm likely to oversleep for.\nAC: (1) Given a class starts before 9:00 AM, when added to the calendar, a visible warning banner appears. (2) Warning shows the exact start time. (3) Student can dismiss the warning and still add the class.",
+            "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
+            "status": "todo",
+            "type": "User Story",
+            "priority": "Medium",
+            "owner": ""
+        }
+    ],
     "analysis": {
-        "ambiguity1": "Yêu cầu \"advisor có thể override thủ công nếu student có special permission\" (Head of Advising) còn mơ hồ vì không định nghĩa \"special permission\" là gì: ai là người cấp phép (chính advisor tự quyết, hay cần phê duyệt từ khoa), có cần hồ sơ/giấy tờ chứng minh không, và override có giới hạn theo môn học hay số lần không. Nếu không làm rõ, hệ thống không thể xây dựng luồng xin phép/duyệt override một cách nhất quán.",
+        "ambiguity1": "Yêu cầu \"advisor có thể override thủ công nếu student có special permission\" (Head of Advising)\ncòn mơ hồ vì không định nghĩa \"special permission\" là gì: ai là người cấp phép (chính advisor\ntự quyết, hay cần phê duyệt từ khoa), có cần hồ sơ/giấy tờ chứng minh không, và override có\ngiới hạn theo môn học hay số lần không. Nếu không làm rõ, hệ thống không thể xây dựng luồng\nxin phép/duyệt override một cách nhất quán.",
         "ambiguity2": "Yêu cầu \"cảnh báo nếu tôi chọn lớp bắt đầu lúc 8:00 AM\" (Freshmen focus group) mơ hồ vì mốc\n8:00 AM chỉ là sở thích cá nhân của một nhóm sinh viên, không phải quy tắc nghiệp vụ rõ ràng:\nngưỡng giờ \"quá sớm\" có nên cấu hình được theo từng sinh viên không, cảnh báo hiển thị dưới\ndạng gì (popup chặn thao tác hay chỉ là banner), và tính năng này áp dụng cho toàn bộ sinh viên\nhay chỉ optional theo cài đặt cá nhân.",
         "conflictSolution": "Xung đột: Registrar yêu cầu không cho thêm lớp đã đầy chỗ vào roadmap (dựa trên dữ liệu\nreal-time), nhưng Head of Advising lại muốn sinh viên lập kế hoạch 4 năm trước, kể cả khi\nchưa biết lớp ở tương lai xa có còn chỗ hay không.\n\nGiải pháp đề xuất: Tách hai chế độ trong roadmap builder —\n(1) \"Immediate Enrollment\" cho học kỳ sắp đăng ký: bắt buộc kiểm tra sĩ số real-time từ\ndatabase, chặn thêm lớp đã đầy.\n(2) \"Long-Term Draft Plan\" cho các học kỳ xa hơn (chưa mở đăng ký, chưa có dữ liệu sĩ số):\ncho phép sinh viên đặt placeholder môn học mà không kiểm tra sĩ số, kèm ghi chú rõ \"chưa xác\nnhận chỗ\". Hệ thống tự động re-validate các placeholder này khi học kỳ đó tới gần ngày mở đăng\nký, và cảnh báo sinh viên nếu môn đã đầy để họ điều chỉnh kế hoạch.",
         "nfr1": "NFR 1: Security & Privacy — Hệ thống phải đảm bảo một sinh viên không bao giờ xem được thời\nkhóa biểu của sinh viên khác (role-based access control), và mọi lần advisor override prerequisite\nphải được ghi log (timestamp, advisor ID, student ID, lý do) phục vụ audit.",
