@@ -1,5 +1,5 @@
 {
-    "savedAt": "2026-08-27T13:38:38.500Z",
+    "savedAt": "2026-08-27T13:39:16.649Z",
     "groups": [
         {
             "id": "0a59d418-6230-44af-b7e6-ce8faed7b43e",
@@ -17,6 +17,16 @@
             "id": "cddfe016-cdb3-4900-a3fe-02a61c1fe423",
             "title": "Student",
             "description": "As a Student, I want to register using only my university .edu email, so that the marketplace stays exclusive to verified students.\nAC: (1) Non-.edu domains are rejected with a clear error. (2) A verification link is sent to the .edu address before activation. (3) Unverified accounts cannot list or buy items.",
+            "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
+            "status": "todo",
+            "type": "User Story",
+            "priority": "Medium",
+            "owner": ""
+        },
+        {
+            "id": "3243654d-f0a5-4ce2-be4d-52f6a10fa908",
+            "title": "Student",
+            "description": "As a Student, I want to scan a textbook's barcode with my phone camera, so that I can list it for sale without typing the ISBN and title manually.\nAC: (1) Scanner recognizes standard ISBN barcodes and auto-fills title/ISBN. (2) Student can edit auto-filled fields before publishing. (3) If unrecognized, the form falls back to manual entry.",
             "groupId": "21b8213b-d884-468a-9b25-cc0734531353",
             "status": "todo",
             "type": "User Story",
