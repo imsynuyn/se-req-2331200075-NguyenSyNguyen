@@ -1,0 +1,24 @@
+{
+    "savedAt": "2026-08-27T13:35:34.593Z",
+    "groups": [
+        {
+            "id": "0a59d418-6230-44af-b7e6-ce8faed7b43e",
+            "name": "Minors",
+            "color": "#d97706"
+        },
+        {
+            "id": "21b8213b-d884-468a-9b25-cc0734531353",
+            "name": "Standard Work",
+            "color": "#2563eb"
+        }
+    ],
+    "tickets": [],
+    "analysis": {
+        "ambiguity1": "Yêu cầu \"cho phép đấu giá (auction) chứ không chỉ giá cố định\" (Senior student) còn mơ hồ vì\nkhông định nghĩa thời lượng đấu giá, bước giá tối thiểu (bid increment), có thông báo cho người\nbị outbid không, và điều gì xảy ra nếu hết thời gian mà không ai đặt giá (huỷ hay tự bán ở giá\nkhởi điểm).",
+        "ambiguity2": "",
+        "conflictSolution": "",
+        "nfr1": "",
+        "nfr2": "",
+        "nfr3": ""
+    }
+}
