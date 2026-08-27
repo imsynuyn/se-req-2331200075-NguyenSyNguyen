@@ -1,5 +1,5 @@
 {
-    "savedAt": "2026-08-27T13:42:51.506Z",
+    "savedAt": "2026-08-27T13:43:12.136Z",
     "groups": [
         {
             "id": "0a59d418-6230-44af-b7e6-ce8faed7b43e",
@@ -16,7 +16,7 @@
     "analysis": {
         "ambiguity1": "Yêu cầu \"Chef có thể đánh dấu món 'Sold Out' ngay lập tức\" còn mơ hồ vì chưa rõ ai có quyền\nthao tác này (chỉ Chef hay cả nhân viên bếp khác), và \"ngay lập tức\" có nghĩa là gì đối với các\nđơn hàng đang trong quá trình đặt (checkout) — có bị huỷ/chặn thanh toán hay không.",
         "ambiguity2": "Yêu cầu \"kitchen display hoạt động offline ít nhất 10 phút và đồng bộ khi có mạng lại\" mơ hồ vì\nkhông nêu rõ điều gì xảy ra với đơn hàng sinh viên đặt trong lúc offline (có được xếp hàng chờ\ngửi không, hay bị từ chối), và cách xử lý xung đột nếu một món đã bán hết trong lúc app đang\noffline nhưng đơn hàng cho món đó vẫn được đồng bộ lên sau.",
-        "conflictSolution": "",
+        "conflictSolution": "Xung đột (ngầm định): Cafeteria Manager muốn sinh viên đặt món từ xa qua điện thoại trong lúc\nđang di chuyển (tăng tốc độ đặt hàng), nhưng chính việc đặt hàng từ xa này lại làm trầm trọng\nthêm đúng vấn đề mà Chef gặp phải — sinh viên tiếp tục đặt món đã hết trong nhiều phút vì menu\ntrên điện thoại chưa cập nhật kịp trạng thái \"Sold Out\", đặc biệt khi kết hợp với chế độ offline\n10 phút của kitchen display.\n\nGiải pháp đề xuất: Phát trạng thái menu (đặc biệt \"Sold Out\") theo thời gian thực tới mọi thiết\nbị đang kết nối (qua WebSocket/push) trong vòng vài giây. Với đơn hàng được xếp hàng lúc offline,\nhệ thống sẽ kiểm tra lại tình trạng món ăn ngay khi đồng bộ; nếu món đã hết, đơn hàng đó được\ngắn cờ để sinh viên chọn món thay thế hoặc được hoàn tiền, thay vì gửi thẳng một đơn không hợp\nlệ xuống bếp.",
         "nfr1": "",
         "nfr2": "",
         "nfr3": ""
